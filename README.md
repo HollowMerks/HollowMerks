@@ -82,6 +82,18 @@ Funciona en Linux y Windows sin instalar nada en la computadora.
   <img src="assets/usa-ia-claro.svg" alt="Claude Code, Codex, Ollama y n8n">
 </picture>
 
-<a href="https://tenor.com/view/neon-genesis-evangelion-screen-calculate-anime-gif-17152243"><img width="49%" src="https://media.tenor.com/B45n-g_GGmgAAAAd/neon-genesis-evangelion-screen.gif" alt="Evangelion: Pantalla de cálculo de las MAGI"></a> <a href="https://tenor.com/view/nerv-evangelion-gif-22034953"><img width="49%" src="https://media.tenor.com/Pbr4YSzZgSYAAAAd/nerv-evangelion.gif" alt="Evangelion: Gráfica naranja de NERV"></a>
-
 <a href="https://tenor.com/view/anime-aesthetic-city-train-moon-gif-17915550"><img width="100%" src="https://media.tenor.com/asJFBWDay04AAAAd/anime-aesthetic.gif" alt="Ciudad de noche: Tren, cerezos y luces moradas"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-actividad-oscuro.svg">
+  <img src="assets/titulo-actividad-claro.svg" width="100%" alt="Actividad">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ciudad-oscuro.svg">
+  <img src="assets/ciudad-claro.svg" width="100%" alt="Ciudad de noche con 399 ventanas encendidas, una por cada contribución">
+</picture>
+
+<sub>Cada ventana encendida es una contribución y cada edificio, una semana: 399 en el último año, al 24/12/2026.</sub>
+
+<a href="https://tenor.com/view/neon-genesis-evangelion-screen-calculate-anime-gif-17152243"><img width="49%" src="https://media.tenor.com/B45n-g_GGmgAAAAd/neon-genesis-evangelion-screen.gif" alt="Evangelion: Pantalla de cálculo de las MAGI"></a> <a href="https://tenor.com/view/nerv-evangelion-gif-22034953"><img width="49%" src="https://media.tenor.com/Pbr4YSzZgSYAAAAd/nerv-evangelion.gif" alt="Evangelion: Gráfica naranja de NERV"></a>
