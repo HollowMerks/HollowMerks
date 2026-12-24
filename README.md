@@ -91,9 +91,17 @@ Funciona en Linux y Windows sin instalar nada en la computadora.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ciudad-oscuro.svg">
-  <img src="assets/ciudad-claro.svg" width="100%" alt="Ciudad de noche con 399 ventanas encendidas, una por cada contribución">
+  <img src="assets/ciudad-claro.svg" width="100%" alt="Ciudad de noche con 403 ventanas encendidas, una por cada contribución">
 </picture>
 
-<sub>Cada ventana encendida es una contribución y cada edificio, una semana: 399 en el último año, al 24/12/2026.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/panel-lenguajes-oscuro.svg">
+  <img src="assets/panel-lenguajes-claro.svg" width="407" alt="Lenguajes que más uso: PHP, Vue, Blade, TypeScript, Python, JavaScript">
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/panel-registro-oscuro.svg">
+  <img src="assets/panel-registro-claro.svg" width="407" alt="Registro: 403 contribuciones, 86 días activos, 92 en la mejor semana, 7 días seguidos y 4 PR unidos">
+</picture>
+
+<sub>Cada ventana encendida es una contribución y cada edificio, una semana. Lenguajes por tamaño de código en mis 23 repos, sin HTML ni CSS. Datos al 24/12/2026.</sub>
 
 <a href="https://tenor.com/view/neon-genesis-evangelion-screen-calculate-anime-gif-17152243"><img width="49%" src="https://media.tenor.com/B45n-g_GGmgAAAAd/neon-genesis-evangelion-screen.gif" alt="Evangelion: Pantalla de cálculo de las MAGI"></a> <a href="https://tenor.com/view/nerv-evangelion-gif-22034953"><img width="49%" src="https://media.tenor.com/Pbr4YSzZgSYAAAAd/nerv-evangelion.gif" alt="Evangelion: Gráfica naranja de NERV"></a>
