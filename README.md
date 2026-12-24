@@ -5,7 +5,12 @@
 
 Estudio Ingeniería de Sistemas, mención Inteligencia Artificial. **[Ver mi portafolio](https://jasser-day.pages.dev)**
 
-<a href="https://tenor.com/view/lucy-lucyna-kushinada-lucy-cyberpunk-cyberpunk-edgerunners-cyberpunk-gif-4360389720410791942"><img align="right" width="340" vspace="10" src="https://media.tenor.com/PIM3WS9ZoAYAAAAd/lucy-lucyna-kushinada.gif" alt="Cyberpunk: Edgerunners: Lucy en morado"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-proyectos-oscuro.svg">
+  <img src="assets/titulo-proyectos-claro.svg" width="100%" alt="Proyectos">
+</picture>
+
+<a href="https://tenor.com/view/lucy-lucyna-kushinada-lucy-cyberpunk-cyberpunk-edgerunners-cyberpunk-gif-4360389720410791942"><img align="right" width="320" src="https://media.tenor.com/PIM3WS9ZoAYAAAAd/lucy-lucyna-kushinada.gif" alt="Cyberpunk: Edgerunners: Lucy en morado"></a>
 
 ### Sistema para una distribuidora
 
@@ -25,7 +30,9 @@ Si se corta internet a mitad del examen, el estudiante sigue y entrega igual. En
   <img src="assets/usa-evaluaciones-claro.svg" alt="Hecho con Django, Python, React, TypeScript, Kotlin, PostgreSQL y Redis">
 </picture>
 
-<a href="https://tenor.com/view/ghost-in-the-shell-kokaku-kidotai-japanese-manga-japanese-manga-gif-5605543"><img align="right" width="340" vspace="10" src="https://media.tenor.com/AaKxJMHwgJUAAAAd/ghost-in-the-shell-kokaku-kidotai.gif" alt="Ghost in the Shell: Teclado azul visto desde arriba"></a>
+<br clear="all">
+
+<a href="https://tenor.com/view/ghost-in-the-shell-kokaku-kidotai-japanese-manga-japanese-manga-gif-5605543"><img align="right" width="320" src="https://media.tenor.com/AaKxJMHwgJUAAAAd/ghost-in-the-shell-kokaku-kidotai.gif" alt="Ghost in the Shell: Teclado azul visto desde arriba"></a>
 
 ### [Control de calidad](https://github.com/HollowMerks/SISITEMA-DE-SEGUIMIENTO-Y-CONTROL)
 
@@ -35,6 +42,11 @@ Registra la higiene y la limpieza de una planta de alimentos e imprime el formul
   <source media="(prefers-color-scheme: dark)" srcset="assets/usa-calidad-oscuro.svg">
   <img src="assets/usa-calidad-claro.svg" alt="Hecho con React, TypeScript, Vite, Tailwind CSS y Supabase">
 </picture>
+
+<br>
+<br clear="all">
+
+<a href="https://tenor.com/view/retro-pixelized-pink-night-city-retro-pixel-city-gif-2145830818469310868"><img align="right" width="320" src="https://media.tenor.com/HceFwqLy8ZQAAAAd/retro-pixelized-pink-night-city-retro.gif" alt="Pixel art: Ciudad rosada con reflectores"></a>
 
 ### [Simulador de brazo robótico](https://github.com/HollowMerks/BRAZO)
 
@@ -54,23 +66,22 @@ Funciona en Linux y Windows sin instalar nada en la computadora.
   <img src="assets/usa-usb-claro.svg" alt="Hecho con Bash, Node.js y Linux">
 </picture>
 
-<a href="https://tenor.com/view/neon-genesis-evangelion-screen-calculate-anime-gif-17152243"><img align="right" width="340" vspace="10" src="https://media.tenor.com/B45n-g_GGmgAAAAd/neon-genesis-evangelion-screen.gif" alt="Evangelion: Pantalla de cálculo de las MAGI"></a>
+<br clear="all">
 
-### También uso
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-herramientas-oscuro.svg">
+  <img src="assets/titulo-herramientas-claro.svg" width="100%" alt="Herramientas">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/usa-general-oscuro.svg">
   <img src="assets/usa-general-claro.svg" alt="Blender, Garuda Linux, Git, Rust, Next.js y Flutter">
-</picture>
-
-### IA y automatización
-
+</picture>&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/usa-ia-oscuro.svg">
   <img src="assets/usa-ia-claro.svg" alt="Claude Code, Codex, Ollama y n8n">
 </picture>
 
-<br clear="all">
-<br>
+<a href="https://tenor.com/view/neon-genesis-evangelion-screen-calculate-anime-gif-17152243"><img width="49%" src="https://media.tenor.com/B45n-g_GGmgAAAAd/neon-genesis-evangelion-screen.gif" alt="Evangelion: Pantalla de cálculo de las MAGI"></a> <a href="https://tenor.com/view/nerv-evangelion-gif-22034953"><img width="49%" src="https://media.tenor.com/Pbr4YSzZgSYAAAAd/nerv-evangelion.gif" alt="Evangelion: Gráfica naranja de NERV"></a>
 
 <a href="https://tenor.com/view/anime-aesthetic-city-train-moon-gif-17915550"><img width="100%" src="https://media.tenor.com/asJFBWDay04AAAAd/anime-aesthetic.gif" alt="Ciudad de noche: Tren, cerezos y luces moradas"></a>
